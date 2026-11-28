@@ -1,4 +1,4 @@
-# Aleksandr | Security Analyst
+# Aleksandr | Cybersecurity Specialist
 
 **Junior Cybersecurity Specialist | Exploring AI Security | Python & Automation**  
 📍 Vilnius, Lithuania · 🗣️ Lithuanian (C1) · Russian (native) · English (B2)
