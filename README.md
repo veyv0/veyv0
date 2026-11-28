@@ -17,7 +17,6 @@ Open to **junior cybersecurity roles and internships** roles — Vilnius or remo
 |---|---|---|
 | [enterprise-network-lab](https://github.com/veyv0/enterprise-network-lab) | Multi-site enterprise network: OSPF, HSRP, VLANs, LACP, NAT/PAT and network security | 🟢 completed |
 | [security-lab](https://github.com/veyv0/security-lab) | Home SOC lab: architecture, network diagram, notes, detections | 🟢 active |
-| [ai-security-notes](https://github.com/veyv0/ai-security-notes) | OWASP LLM Top 10 from a defender's view: how each attack looks in logs and how to detect it | 🟢 active |
 
 ### 📚 Currently learning
 
