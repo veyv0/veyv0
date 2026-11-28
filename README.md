@@ -15,6 +15,7 @@ Open to **junior cybersecurity roles and internships** roles — Vilnius or remo
 
 | Project | What it is | Status |
 |---|---|---|
+| [enterprise-network-lab](https://github.com/veyv0/enterprise-network-lab) | Multi-site enterprise network: OSPF, HSRP, VLANs, LACP, NAT/PAT and network security | 🟢 completed |
 | [security-lab](https://github.com/veyv0/security-lab) | Home SOC lab: architecture, network diagram, notes, detections | 🟢 active |
 | [ai-security-notes](https://github.com/veyv0/ai-security-notes) | OWASP LLM Top 10 from a defender's view: how each attack looks in logs and how to detect it | 🟢 active |
 
@@ -33,6 +34,8 @@ Open to **junior cybersecurity roles and internships** roles — Vilnius or remo
 ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![Cisco](https://img.shields.io/badge/Cisco-049FD9?style=flat-square&logo=cisco&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ### 🏅 TryHackMe
 
